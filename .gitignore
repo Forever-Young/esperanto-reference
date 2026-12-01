@@ -1,0 +1,7 @@
+/*.pdf
+/*.epub
+/.venv/
+/.DS_Store
+/site/
+__pycache__/
+/orig/
