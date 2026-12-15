@@ -1,0 +1,37 @@
+digraph blood {
+  graph [label=<Линия ведёт от старшего поколения к младшему>, labelloc=b, fontsize=10, fontcolor="#293747", rankdir=TB, nodesep=0.3, ranksep=0.4, fontname="Arial", bgcolor="white", pad=0.2, newrank=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=11, color="#293747", fontcolor="#293747", margin="0.16,0.06"];
+  edge  [color="#293747", arrowhead=none];
+
+  ta [label=<<b>prapraavo</b><br/>прапрадед>];
+  ba [label=<<b>praavo /<br/>praavino</b><br/>прадед / прабабушка>];
+  ab [label=<<b>avo /<br/>avino</b><br/>дедушка / бабушка>];
+  ta2 [label=<<b>frato aŭ fratino de geavo</b><br/>брат или сестра дедушки или<br/>бабушки>];
+  pa [label=<<b>patro /<br/>patrino</b><br/>отец / мать>];
+  ti [label=<<b>onklo /<br/>onklino</b><br/>дядя / тётя>];
+  yo [label=<<b>mi</b><br/>я>, penwidth=2];
+  he [label=<<b>frato /<br/>fratino</b><br/>брат / сестра>];
+  pr [label=<<b>kuzo /<br/>kuzino</b><br/>двоюродный брат или сестра>];
+  pr2 [label=<<b>filo aŭ filino de kuzo de mia patro</b><br/>троюродный брат или сестра>];
+  hi [label=<<b>filo /<br/>filino</b><br/>сын / дочь>];
+  so [label=<<b>nevo /<br/>nevino</b><br/>племянник / племянница>];
+  ni [label=<<b>nepo /<br/>nepino</b><br/>внук / внучка>];
+  sn [label=<<b>filo aŭ filino de nevo aŭ nevino</b><br/>внучатый племянник / внучатая<br/>племянница>];
+  bn [label=<<b>pranepo /<br/>pranepino</b><br/>правнук / правнучка>];
+  tn [label=<<b>prapranepo</b><br/>праправнук>];
+  pti [label=<<b>la kuzo de mia patro</b><br/>двоюродный брат отца>];
+
+  { rank=same; ab; ta2; }
+  { rank=same; pa; ti; pti; }
+  { rank=same; yo; he; pr; pr2; }
+  { rank=same; hi; so; }
+  { rank=same; ni; sn; }
+
+  ta -> ba -> ab -> pa -> yo -> hi -> ni -> bn -> tn;
+  ba -> ta2;
+  ab -> ti;
+  pa -> he;
+  ti -> pr;
+  ta2 -> pti -> pr2;
+  he -> so -> sn;
+}
