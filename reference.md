@@ -22,7 +22,7 @@
 | **c**, **ĉ** | **c** [ts] — как русское «ц». **ĉ** [tʃ] — примерно как «ч», обычно твёрже | *cento* — сотня, *ĉambro* — комната |
 | **g**, **ĝ** | **g** [ɡ] — как «г», в том числе перед **e** и **i**. **ĝ** [dʒ] — слитное «дж» | *gitaro* — гитара, *ĝardeno* — сад |
 | **h**, **ĥ** | **h** [h] — лёгкий выдох, как английское *h*. **ĥ** [x] — как русское «х» | *horo* — час, *eĥo* — эхо |
-| **j**, **ĵ** | **j** [j] — как «й». **ĵ** [ʒ] — примерно как «ж» | *jaro* — год, *ĵurnalo* — газета, журнал |
+| **j**, **ĵ** | **j** [j] — как «й». **ĵ** [ʒ] — примерно как «ж» | *jaro* — год, *ĵurnalo* — газета |
 | **s**, **ŝ** | **s** [s] — как «с». **ŝ** [ʃ] — примерно как «ш» | *suno* — солнце, *ŝuo* — туфля |
 | **ŭ** | Короткий [w] в сочетаниях вроде **aŭ**, **eŭ** | *ankaŭ* — тоже, *Eŭropo* — Европа |
 
@@ -420,7 +420,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | **-inte** | раньше | *Vespermanĝinte, ni ekpromenis.* — Поужинав, мы пошли гулять. |
 | **sufiĉas + -i** | достаточно | *Sufiĉas telefoni unu tagon antaŭe.* — Достаточно позвонить за день. |
 
-«Знал бы я» — придаточное с **se**: *Se mi estus sciinta tion, mi ne estus veninta.* — Знал бы я это, не пришёл бы. В обычной речи хватает простых форм: *Se mi scius tion, mi ne venus.*
+«Знал бы я» — придаточное с **se**: *Se mi estus sciinta tion, mi ne estus veninta.* — Знал бы я это, не пришёл бы. В обычной речи хватает простых форм: *Se mi scius tion, mi ne venus.* — Если бы я это знал, я бы не пришёл.
 
 **Частые ошибки:**
 
@@ -741,7 +741,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 **Ожидание.** *atendi la buson* — ждать автобус. *esperi respondon* — надеяться на ответ. *antaŭvidi malfruon* — ожидать задержку.
 
-**Деньги.** *venki en matĉo* — выиграть матч. *gajni cent eŭrojn* — заработать сто евро. *ricevi sian salajron* — получить зарплату.
+**Деньги.** *venki en matĉo* — выиграть матч. *gajni cent eŭrojn* — выиграть или заработать сто евро. *ricevi sian salajron* — получить зарплату.
 
 **Потеря.** *perdi ŝlosilon* — потерять ключ. *maltrafi la trajnon* — опоздать на поезд. *sopiri pri la hejmo* — скучать по дому.
 
@@ -825,8 +825,8 @@ H-система предусмотрена в *Fundamento* — «Основах
 | *kamero* | фотоаппарат, камера (устройство) | тюремная камера — *ĉelo* | *Mi forgesis mian kameron.* — Я забыл фотоаппарат. |
 | *kompleto* | костюм, комплект одежды | комплект вообще — *aro* | *Li portis grizan kompleton.* — На нём был серый костюм. |
 | *ordinara* | обычный | ординарный (посредственный) — *mezbona* | *Ĝi estis ordinara tago.* — Это был обычный день. |
-| *stacio* / *stacidomo* | станция / здание вокзала | | *Ni renkontiĝos en la stacidomo.* — Встретимся на вокзале. |
-| *kabineto* | кабинет (комната) и кабинет министров | | *La ministro kunvokis la kabineton.* — Министр созвал кабинет. |
+| *stacio* / *stacidomo* | станция / здание вокзала | — | *Ni renkontiĝos en la stacidomo.* — Встретимся на вокзале. |
+| *kabineto* | кабинет (комната) и кабинет министров | — | *La ministro kunvokis la kabineton.* — Министр созвал кабинет. |
 | *konkurso* | конкурс | конкуренция — *konkurenco* | *Ŝi gajnis la konkurson.* — Она выиграла конкурс. |
 
 ### Для знающих английский {level=B1}
@@ -1088,10 +1088,10 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 Размер — *grandeco*; так же говорят и о размере обуви. Размеры в разных странах свои, поэтому полезно назвать систему: *eŭropa grandeco 40* — европейский 40-й.
 
-- *Kiun grandecon vi portas?* — Какой у вас размер? *Mi portas grandecon M.* — У меня M. *Miaj ŝuoj estas grandeco 42.* — У меня 42-й размер обуви.
+- *Kiun grandecon vi portas?* — Какой у вас размер? *Mi portas grandecon M.* — У меня M. *Mi portas ŝuojn de grandeco 42.* — У меня 42-й размер обуви.
 - *Kie estas la provejo?* — Где примерочная?
 - *Ĝi bone konvenas al vi.* — Вам идёт (хорошо сидит). *Ĝi ne konvenas al mi.* — Мне не подходит.
-- *La pantalono estas tro mallarĝa / tro larĝa / tro longa.* — Брюки узкие / широкие / длинные. *La ŝuoj premas.* — Туфли жмут.
+- *La pantalono estas tro mallarĝa / tro larĝa / tro longa.* — Брюки слишком узкие / широкие / длинные. *La ŝuoj premas.* — Туфли жмут.
 - *Ĉu vi havas ĝin en pli malgranda grandeco?* — Есть на размер меньше?
 - *Ĉu vi povas paki ĝin kiel donacon?* — Можете упаковать в подарок?
 - *Ĉu mi povas interŝanĝi ĝin?* — Можно обменять? *Mi ŝatus redoni ĝin.* — Я хотел бы это вернуть. *Jen la kvitanco.* — Вот чек.
@@ -1197,7 +1197,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | Перейдите улицу | *Transiru la straton.* | *trans* — через: *Transiru la placon.* — Пройдите через площадь. |
 | До светофора | *ĝis la semaforo* | *Ĉe la semaforo turnu vin dekstren.* — На светофоре поверните направо. |
 | На перекрёстке | *ĉe la vojkruciĝo* | *ĉe la trafikrondo* — на круговом движении. |
-| В конце улицы | *ĉe la fino de la strato* | |
+| В конце улицы | *ĉe la fino de la strato* | *La muzeo estas ĉe la fino de la strato.* — Музей в конце улицы. |
 | Напротив | *kontraŭ* | *kontraŭ la preĝejo* — напротив церкви. |
 | На углу | *ĉe la angulo* | *ĉe la angulo de la stratoj Lenin kaj Puŝkin* — на углу улиц Ленина и Пушкина. |
 
@@ -1209,7 +1209,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | Горит красный / зелёный | *La lumo estas ruĝa / verda.* / *Estas ruĝe.* | *La semaforo ŝaltiĝis al verda.* — Загорелся зелёный. |
 | Проехать на красный | *trapasi ĉe ruĝa lumo* | *Li trapasis ĉe ruĝa lumo.* — Он проехал на красный. |
 | Пешеходный переход | *piedira transirejo*, *zebrostrio* | *Transiru ĉe la zebrostrio.* — Переходите по зебре. |
-| Пешеход | *piediranto* | от *piede* — пешком и *iri* — идти. |
+| Пешеход | *piediranto* | от *piedo* — нога и *iri* — идти. |
 | Уступить дорогу | *cedi la vojon* | *Cedu la vojon!* — Уступи дорогу! |
 
 **Улица:** *strato* — улица, *avenuo* — проспект, *placo* — площадь, *trotuaro* — тротуар, *veturejo* — проезжая часть, *vojrando* — обочина.
@@ -1228,7 +1228,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | *ŝanĝi linion*, *transiri* | сделать пересадку | *Vi devas ŝanĝi linion ĉe la centra stacio.* — Нужно пересесть на центральной станции. |
 | *malfruo* | опоздание | *La trajno havas duonhoran malfruon.* — Поезд опаздывает на полчаса. |
 
-**Ехать и идти.** *Iri* — идти (пешком или вообще перемещаться); *veturi* — ехать на транспорте: *Mi veturas per buso.* — Я еду на автобусе. *Per* вводит средство: *per biciklo, per aŭto*.
+**Ехать и идти.** *Iri* — идти (пешком или вообще перемещаться); *veturi* — ехать на транспорте: *Mi veturas per buso.* — Я еду на автобусе. *Per* вводит средство: *per biciklo, per aŭto* — на велосипеде, на машине.
 
 ### Такси {level=A2}
 
@@ -1243,12 +1243,12 @@ H-система предусмотрена в *Fundamento* — «Основах
 | Слово | Значение | Пример и перевод |
 |---|---|---|
 | *aŭto* | машина | *ŝoforo* — водитель, *stiri* — вести машину. |
-| *benzinejo* | заправка | *Ni devas haltiĝi ĉe benzinejo.* — Надо остановиться на заправке. |
+| *benzinejo* | заправка | *Ni devas halti ĉe benzinejo.* — Надо остановиться на заправке. |
 | *parkumi* | парковаться | *Ĉu oni rajtas parkumi ĉi tie?* — Здесь можно парковаться? *parkumejo* — парковка. |
 | *stirpermesilo* | водительские права | *Ĉu vi havas stirpermesilon?* — У вас есть права? |
 | *trafikŝtopiĝo* | пробка | *Ni restis en trafikŝtopiĝo.* — Мы застряли в пробке. |
 | *monpuno* | штраф | *Mi ricevis monpunon.* — Меня оштрафовали. |
-| *aŭtovojo* | автомагистраль | |
+| *aŭtovojo* | автомагистраль | *Sur la aŭtovojo oni veturas rapide.* — По автомагистрали ездят быстро. |
 
 #### Прокат и устройство машины
 
@@ -1270,7 +1270,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 **Автошкола.** *leciono pri stirado* — урок вождения. *ekzameno pri stirado* — экзамен по вождению.
 
-**В сервисе.** *Pneŭo de mia aŭto malŝveliĝis. Ĉu vi povas ripari ĝin?* — У меня спустило колесо. Вы можете его починить?
+**В сервисе.** *Pneŭo de mia aŭto malŝvelis. Ĉu vi povas ripari ĝin?* — У меня спустило колесо. Вы можете его починить?
 
 ### Пешком и на велосипеде {level=A2}
 
@@ -1507,7 +1507,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 - *Certe, kio okazis?* — Конечно, что случилось?
 - *Ĉu vi memoras la kurson, pri kiu mi rakontis? Oni akceptis min!* — Помнишь курс, про который я рассказывал? Меня взяли!
 - *Ĉu vere? Bonege! Kiam vi komencos?* — Правда? Отлично! Когда начинаешь?
-- *En marto, aŭ pli ĝuste la unuan de aprilo.* — В марте, а точнее, первого апреля.
+- *En Marto, aŭ pli ĝuste la unuan de Aprilo.* — В марте, а точнее, первого апреля.
 - *Gratulon! Cetere, ĉu vi venos sabate por vespermanĝi?* — Поздравляю! Кстати, придёшь в субботу на ужин?
 - *Volonte! Nu, mi devas kuri. Ĝis!* — С удовольствием! Ну, мне надо бежать. Пока!
 
@@ -1537,7 +1537,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 >
 > Estimataj sinjoroj,
 >
-> mi skribas pri la mendo n-ro 4815, kiun mi ricevis la trian de marto. Kiam mi malfermis la pakaĵon, mi konstatis, ke la kafmaŝino ne funkcias.
+> mi skribas pri la mendo n-ro 4815, kiun mi ricevis la trian de Marto. Kiam mi malfermis la pakaĵon, mi konstatis, ke la kafmaŝino ne funkcias.
 >
 > Mi aldonas la kvitancon kaj du fotojn. Mi petas, ke vi anstataŭigu la maŝinon aŭ repagu la tutan sumon.
 >
@@ -1690,7 +1690,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
-| *mojosa* | классный, модный | *Via nova jako estas mojosa!* — Классная у тебя куртка! Слово собрано из начальных слогов *moderna, juna, stila* — «современный, молодёжный, стильный». |
+| *mojosa* | классный, модный | *Via nova jako estas mojosa!* — Классная у тебя куртка! Слово сложено из названий первых букв (*mo, jo, so*) выражения *moderna, juna, stila* — «современный, молодёжный, стильный». |
 | *bonege!* | отлично! | *Ni iros al la koncerto? Bonege!* — Пойдём на концерт? Отлично! |
 | *ĝis!* | пока! | краткое от *ĝis revido*. |
 | *saluton!* | привет! | нейтрально, подходит почти везде. |
@@ -1701,7 +1701,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 **Суффикс -aĉ- как оценка.** *Domaĉo* — развалюха, *veteraĉo* — мерзкая погода, *skribaĉi* — писать каракулями, *babilaĉi* — нести чепуху. Это самый частый способ сказать о чём-то пренебрежительно, не ругаясь.
 
-**Суффиксы ласки.** *-ĉj-* и *-nj-* — уменьшительные для имён и родных: *paĉjo* — папа, *panjo* — мама, *Joĉjo* (от *Johano*), *Manjo* (от *Maria*).
+**Суффиксы ласки.** *-ĉj-* и *-nj-* — уменьшительные для имён и родных: *paĉjo* — папа, *panjo* — мама, *Joĉjo* — Ваня (от *Johano*), *Manjo* — Маша (от *Maria*).
 
 ### Ругательства и их смягчённые варианты {level=B2}
 
@@ -1728,7 +1728,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 
 ### Как понимать варианты {level=B2}
 
-В международном разговоре собеседники приносят с собой привычки своих первых языков. Можно услышать разную реализацию **r**, услышать разные заимствования или увидеть разные формы записи. Общая грамматика позволяет уточнить смысл, даже если слово или акцент непривычны.
+В международном разговоре собеседники приносят с собой привычки своих первых языков. Можно услышать разную реализацию **r**, разные заимствования или увидеть разные формы записи. Общая грамматика позволяет уточнить смысл, даже если слово или акцент непривычны.
 
 В названиях стран встречаются пары вроде *Francio* и *Francujo* — Франция. Обе формы употребляются. Следите за принятым для конкретной страны названием: *Kanado* — Канада, *kanadano* — житель или гражданин Канады. В обращении *vi* подходит для большинства ситуаций, а в третьем лице можно выбрать имя или *tiu persono* — этот человек, если пол неизвестен или несущественен. Подробнее о формах в [главе о местоимениях](#pronouns).
 
@@ -1972,7 +1972,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | 42 | \**Mi interesiĝas per muziko.* | *Mi interesiĝas pri muziko.* — Я интересуюсь музыкой. | *Interesiĝi pri*: [раздел&nbsp;17](#verb-patterns). |
 | 43 | \**Mi veturas sur buso.* | *Mi veturas per buso.* — Я еду на автобусе. | Транспорт — *per*: [раздел&nbsp;9](#prepositions). |
 | 44 | \**en la dua horo* | *je la dua* — в два часа | Час — *je la*: [раздел&nbsp;27](#dates-measures). |
-| 45 | \**tri majo* | *la tria de majo* — третье мая | Число месяца — порядковое: [раздел&nbsp;27](#dates-measures). |
+| 45 | \**tri Majo* | *la tria de Majo* — третье мая | Число месяца — порядковое: [раздел&nbsp;27](#dates-measures). |
 
 ### Слова {#ошибки-слова level=A2}
 
@@ -2162,7 +2162,7 @@ H-система предусмотрена в *Fundamento* — «Основах
 | **через сколько, сколько назад** | *post; antaŭ* | *post unu horo, antaŭ unu jaro* — через час, год назад |
 | **в течение** | *dum* | *dum la vespero* — в течение вечера |
 
-**-n ставят:** дополнение — *Mi vidas vin.* — Я тебя вижу; «куда» — *Mi iras hejmen.* — Я иду домой; дата и срок — *la kvinan de majo* — пятого мая, *du horojn* — два часа; пожелание — *Bonan tagon!* — Добрый день!
+**-n ставят:** дополнение — *Mi vidas vin.* — Я тебя вижу; «куда» — *Mi iras hejmen.* — Я иду домой; дата и срок — *la kvinan de Majo* — пятого мая, *du horojn* — два часа; пожелание — *Bonan tagon!* — Добрый день!
 
 **-n не ставят:** после *esti, iĝi, resti, ŝajni*; после *al, de, el, ĝis, kun, per, por, pri, pro, sen*.
 
